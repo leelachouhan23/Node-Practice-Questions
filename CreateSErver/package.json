@@ -1,0 +1,17 @@
+{
+  "name": "createserver",
+  "version": "1.0.0",
+  "description": "node js practice for creating server",
+  "license": "ISC",
+  "author": "Leela Chouhan",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "lodash": "^4.18.1",
+    "nodemon": "^3.1.14"
+  }
+}
